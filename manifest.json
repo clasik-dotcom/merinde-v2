@@ -1,0 +1,17 @@
+{
+  "name": "Merinde — Plan alimentar & buget",
+  "short_name": "Merinde",
+  "description": "Planificator de mese, buget și listă de cumpărături pentru supermarketurile din România.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef2ef",
+  "theme_color": "#1f6f54",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

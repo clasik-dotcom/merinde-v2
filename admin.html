@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merinde — Admin Prețuri</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <img src="./icon.svg" alt="" class="brand-logo" />
+          <div>
+            <div class="brand-title font-editorial">Merinde Admin</div>
+            <div class="brand-sub">Moderare prețuri propuse</div>
+          </div>
+        </div>
+        <a href="./" class="btn btn-sm" style="text-decoration:none;">← Înapoi la aplicație</a>
+      </div>
+    </header>
+
+    <main class="main-content" id="admin-root"></main>
+  </div>
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const STORE_LABELS = {
+      lidl: 'Lidl', kaufland: 'Kaufland', carrefour: 'Carrefour', penny: 'Penny', mega_image: 'Mega Image'
+    };
+    let pass = sessionStorage.getItem('merinde_admin_pass') || '';
+    let state = { pending: [], prices: { asOf: null, overrides: {} }, ingredients: [] };
+
+    function esc(s) {
+      return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+    function toast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2600);
+    }
+
+    async function api(method, body) {
+      const res = await fetch('/api/admin', {
+        method,
+        headers: {
+          'Content-Type': 'application/json',
+          'x-admin-password': pass
+        },
+        body: body ? JSON.stringify(body) : undefined
+      });
+      const json = await res.json();
+      if (!res.ok) throw new Error(json.error || 'Eroare server');
+      return json;
+    }
+
+    async function loadAll() {
+      const root = document.getElementById('admin-root');
+      if (!pass) {
+        root.innerHTML = `
+          <div class="card" style="max-width:420px; margin:20px auto;">
+            <div class="card-title">🔐 Autentificare Admin</div>
+            <div class="field" style="margin-bottom:12px;">
+              <label for="adm-pass">Parola (ADMIN_PASSWORD din Vercel)</label>
+              <input id="adm-pass" class="input" type="password" placeholder="Introdu parola..." />
+            </div>
+            <button id="btn-login" class="btn btn-primary btn-block" type="button">Intră</button>
+          </div>
+        `;
+        document.getElementById('btn-login').onclick = async () => {
+          pass = document.getElementById('adm-pass').value;
+          if (!pass) return;
+          sessionStorage.setItem('merinde_admin_pass', pass);
+          await loadAll();
+        };
+        return;
+      }
+
+      try {
+        const [adm, ingRes] = await Promise.all([
+          api('GET'),
+          state.ingredients.length ? Promise.resolve(null) : fetch('./data/ingredients.json').then(r => r.json())
+        ]);
+        state.pending = adm.pending || [];
+        state.prices = adm.prices || { asOf: null, overrides: {} };
+        if (ingRes) state.ingredients = ingRes.items || [];
+        render();
+      } catch (err) {
+        toast(err.message);
+        if (err.message.includes('Parolă')) {
+          pass = '';
+          sessionStorage.removeItem('merinde_admin_pass');
+          loadAll();
+        }
+      }
+    }
+
+    function render() {
+      const root = document.getElementById('admin-root');
+      const ovEntries = Object.entries(state.prices.overrides || {});
+
+      root.innerHTML = `
+        <div class="card">
+          <div class="card-title">
+            <span>📩 Propuneri în așteptare (${state.pending.length})</span>
+            <button class="btn btn-sm" id="btn-refresh" type="button">↻ Reîncarcă</button>
+          </div>
+          ${state.pending.length ? state.pending.map((p, idx) => `
+            <div class="grocery-row" style="align-items:center;">
+              <div style="flex:1;">
+                <div style="font-weight:700;">${esc(p.name)} (${esc(p.pack)}) · ${esc(STORE_LABELS[p.store] || p.store)}</div>
+                <div class="small muted">
+                  Preț vechi: <strong>${Number(p.oldPrice).toFixed(2)} lei</strong> →
+                  Propus: <strong style="color:var(--accent);">${Number(p.newPrice).toFixed(2)} lei</strong>
+                  · ${esc(p.date)}
+                </div>
+              </div>
+              <div style="display:flex; gap:6px;">
+                <button class="btn btn-primary btn-sm" data-approve="${idx}" type="button">✓ Aprobă</button>
+                <button class="btn btn-sm" data-reject="${idx}" type="button">✕</button>
+              </div>
+            </div>
+          `).join('') : '<p class="small muted" style="margin:0;">Nicio propunere nouă momentan.</p>'}
+        </div>
+
+        <div class="card">
+          <div class="card-title">
+            <span>✏️ Actualizare manuală rapidă</span>
+            <span class="tiny muted">Ultima actualizare: ${esc(state.prices.asOf || '—')}</span>
+          </div>
+          <div class="grid-3" style="margin-bottom:10px;">
+            <select id="man-ing">
+              ${state.ingredients.map(i => `<option value="${esc(i.id)}">${esc(i.name)} (${i.packSize}${i.packUnit})</option>`).join('')}
+            </select>
+            <select id="man-store">
+              ${Object.entries(STORE_LABELS).map(([k,v]) => `<option value="${k}">${v}</option>`).join('')}
+            </select>
+            <input id="man-price" class="input" type="number" step="0.1" min="0.5" placeholder="Preț nou (lei)" />
+          </div>
+          <button id="btn-manual-save" class="btn btn-primary btn-block" type="button">Salvează prețul live</button>
+        </div>
+
+        <div class="card">
+          <div class="card-title">✅ Prețuri actualizate live (${ovEntries.length} produse)</div>
+          ${ovEntries.length ? ovEntries.map(([id, stores]) => {
+            const ing = state.ingredients.find(x => x.id === id);
+            const list = Object.entries(stores).map(([st, pr]) => `${STORE_LABELS[st] || st}: ${Number(pr).toFixed(2)} lei`).join(' · ');
+            return `<div class="grocery-row"><div class="small"><strong>${esc(ing ? ing.name : id)}</strong> — ${esc(list)}</div></div>`;
+          }).join('') : '<p class="small muted" style="margin:0;">Încă nu există prețuri modificate față de baza inițială.</p>'}
+        </div>
+      `;
+
+      document.getElementById('btn-refresh').onclick = loadAll;
+
+      root.querySelectorAll('[data-approve]').forEach((btn) => {
+        btn.onclick = async () => {
+          const p = state.pending[Number(btn.dataset.approve)];
+          await api('POST', { action: 'approve', raw: p.raw, id: p.id, store: p.store, newPrice: p.newPrice });
+          toast('Preț aprobat și publicat!');
+          loadAll();
+        };
+      });
+
+      root.querySelectorAll('[data-reject]').forEach((btn) => {
+        btn.onclick = async () => {
+          const p = state.pending[Number(btn.dataset.reject)];
+          await api('POST', { action: 'reject', raw: p.raw });
+          toast('Propunere respinsă.');
+          loadAll();
+        };
+      });
+
+      document.getElementById('btn-manual-save').onclick = async () => {
+        const id = document.getElementById('man-ing').value;
+        const store = document.getElementById('man-store').value;
+        const newPrice = Number(document.getElementById('man-price').value);
+        if (!newPrice || newPrice <= 0) { toast('Introdu un preț valid.'); return; }
+        await api('POST', { action: 'set_price', id, store, newPrice });
+        toast('Preț salvat live!');
+        loadAll();
+      };
+    }
+
+    loadAll();
+  </script>
+</body>
+</html>

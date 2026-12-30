@@ -1,0 +1,49 @@
+import fs from 'node:fs';
+
+const file = '/home/dorin/merinde-v2/data/ingredients.json';
+const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+
+const EXTRA = [
+  { id: 'tofu', name: 'Tofu natur', category: 'Proteine vegetale', unit: 'g', packSize: 200, packUnit: 'g', priceByStore: { lidl: 6.5, kaufland: 6.9, carrefour: 7.4, penny: 6.7, mega_image: 7.9 }, macrosPer100: { kcal: 144, p: 15.8, c: 2.8, f: 8.7, fiber: 2.3 }, pantryDefault: false, flags: [] },
+  { id: 'lapte-soia', name: 'Băutură vegetală soia/ovăz', category: 'Lactate & Vegetale', unit: 'ml', packSize: 1000, packUnit: 'ml', priceByStore: { lidl: 7.5, kaufland: 8.2, carrefour: 8.9, penny: 7.8, mega_image: 9.5 }, macrosPer100: { kcal: 42, p: 3.3, c: 2.5, f: 1.8, fiber: 0.6 }, pantryDefault: false, flags: [] },
+  { id: 'iaurt-soia', name: 'Iaurt vegetal de soia', category: 'Lactate & Vegetale', unit: 'g', packSize: 400, packUnit: 'g', priceByStore: { lidl: 8.5, kaufland: 9.2, carrefour: 9.8, penny: 8.8, mega_image: 10.4 }, macrosPer100: { kcal: 50, p: 4.0, c: 2.1, f: 2.3, fiber: 0.8 }, pantryDefault: false, flags: [] },
+  { id: 'piept-curcan', name: 'Piept de curcan', category: 'Carne & Pește', unit: 'g', packSize: 500, packUnit: 'g', priceByStore: { lidl: 21.9, kaufland: 22.9, carrefour: 24.5, penny: 22.5, mega_image: 25.9 }, macrosPer100: { kcal: 135, p: 29.0, c: 0.0, f: 1.5, fiber: 0 }, pantryDefault: false, flags: ['meat'] },
+  { id: 'cod', name: 'File de cod / merluciu', category: 'Carne & Pește', unit: 'g', packSize: 500, packUnit: 'g', priceByStore: { lidl: 22.9, kaufland: 24.5, carrefour: 25.9, penny: 23.5, mega_image: 27.5 }, macrosPer100: { kcal: 82, p: 18.0, c: 0.0, f: 0.7, fiber: 0 }, pantryDefault: false, flags: ['fish'] },
+  { id: 'sardine', name: 'Sardine / macrou conservă', category: 'Carne & Pește', unit: 'g', packSize: 170, packUnit: 'g', priceByStore: { lidl: 6.9, kaufland: 7.5, carrefour: 8.2, penny: 7.1, mega_image: 8.7 }, macrosPer100: { kcal: 208, p: 24.6, c: 0.0, f: 11.4, fiber: 0 }, pantryDefault: false, flags: ['fish'] },
+  { id: 'mozzarella', name: 'Mozzarella proaspătă', category: 'Lactate & Ouă', unit: 'g', packSize: 125, packUnit: 'g', priceByStore: { lidl: 4.9, kaufland: 5.4, carrefour: 5.9, penny: 5.1, mega_image: 6.3 }, macrosPer100: { kcal: 280, p: 18.0, c: 2.2, f: 22.0, fiber: 0 }, pantryDefault: false, flags: ['dairy'] },
+  { id: 'smantana', name: 'Smântână 12%', category: 'Lactate & Ouă', unit: 'g', packSize: 400, packUnit: 'g', priceByStore: { lidl: 6.9, kaufland: 7.4, carrefour: 7.9, penny: 7.1, mega_image: 8.4 }, macrosPer100: { kcal: 136, p: 3.0, c: 4.0, f: 12.0, fiber: 0 }, pantryDefault: false, flags: ['dairy'] },
+  { id: 'kefir', name: 'Kefir / Sana', category: 'Lactate & Ouă', unit: 'ml', packSize: 330, packUnit: 'ml', priceByStore: { lidl: 3.9, kaufland: 4.3, carrefour: 4.6, penny: 4.0, mega_image: 4.9 }, macrosPer100: { kcal: 52, p: 3.3, c: 4.2, f: 2.5, fiber: 0 }, pantryDefault: false, flags: ['dairy'] },
+  { id: 'paste-fara-gluten', name: 'Paste fără gluten (porumb/orez)', category: 'Cereale & Panificație', unit: 'g', packSize: 400, packUnit: 'g', priceByStore: { lidl: 7.9, kaufland: 8.5, carrefour: 9.2, penny: 8.2, mega_image: 9.8 }, macrosPer100: { kcal: 354, p: 7.5, c: 77.0, f: 1.5, fiber: 2.2 }, pantryDefault: false, flags: [] },
+  { id: 'quinoa', name: 'Quinoa', category: 'Cereale & Panificație', unit: 'g', packSize: 400, packUnit: 'g', priceByStore: { lidl: 11.9, kaufland: 12.9, carrefour: 13.9, penny: 12.3, mega_image: 14.8 }, macrosPer100: { kcal: 368, p: 14.1, c: 64.2, f: 6.1, fiber: 7.0 }, pantryDefault: false, flags: [] },
+  { id: 'lipii', name: 'Lipii / tortilla grâu', category: 'Cereale & Panificație', unit: 'g', packSize: 320, packUnit: 'g', priceByStore: { lidl: 6.9, kaufland: 7.5, carrefour: 8.1, penny: 7.1, mega_image: 8.6 }, macrosPer100: { kcal: 306, p: 8.2, c: 52.0, f: 6.8, fiber: 3.1 }, pantryDefault: false, flags: ['gluten'] },
+  { id: 'cartof-dulce', name: 'Cartofi dulci', category: 'Legume & Fructe', unit: 'g', packSize: 1000, packUnit: 'g', priceByStore: { lidl: 8.9, kaufland: 9.5, carrefour: 10.2, penny: 9.2, mega_image: 10.8 }, macrosPer100: { kcal: 86, p: 1.6, c: 20.1, f: 0.1, fiber: 3.0 }, pantryDefault: false, flags: [] },
+  { id: 'vinete', name: 'Vinete', category: 'Legume & Fructe', unit: 'g', packSize: 500, packUnit: 'g', priceByStore: { lidl: 6.4, kaufland: 6.9, carrefour: 7.5, penny: 6.6, mega_image: 8.0 }, macrosPer100: { kcal: 25, p: 1.0, c: 5.9, f: 0.2, fiber: 3.0 }, pantryDefault: false, flags: [] },
+  { id: 'sfecla', name: 'Sfeclă roșie fiartă', category: 'Legume & Fructe', unit: 'g', packSize: 500, packUnit: 'g', priceByStore: { lidl: 5.9, kaufland: 6.5, carrefour: 7.0, penny: 6.1, mega_image: 7.4 }, macrosPer100: { kcal: 43, p: 1.6, c: 9.6, f: 0.2, fiber: 2.8 }, pantryDefault: false, flags: [] },
+  { id: 'salata-verde', name: 'Salată iceberg / mix verde', category: 'Legume & Fructe', unit: 'g', packSize: 200, packUnit: 'g', priceByStore: { lidl: 4.9, kaufland: 5.4, carrefour: 5.9, penny: 5.1, mega_image: 6.3 }, macrosPer100: { kcal: 15, p: 1.2, c: 2.9, f: 0.2, fiber: 1.5 }, pantryDefault: false, flags: [] },
+  { id: 'dovleac', name: 'Dovleac plăcintar', category: 'Legume & Fructe', unit: 'g', packSize: 1000, packUnit: 'g', priceByStore: { lidl: 4.5, kaufland: 4.9, carrefour: 5.4, penny: 4.7, mega_image: 5.8 }, macrosPer100: { kcal: 26, p: 1.0, c: 6.5, f: 0.1, fiber: 1.1 }, pantryDefault: false, flags: [] },
+  { id: 'fasole-verde', name: 'Fasole verde păstăi', category: 'Leguminoase & Conserve', unit: 'g', packSize: 450, packUnit: 'g', priceByStore: { lidl: 5.4, kaufland: 5.9, carrefour: 6.4, penny: 5.6, mega_image: 6.8 }, macrosPer100: { kcal: 31, p: 1.8, c: 7.0, f: 0.2, fiber: 2.7 }, pantryDefault: false, flags: [] },
+  { id: 'mazare', name: 'Mazăre verde congelată', category: 'Leguminoase & Conserve', unit: 'g', packSize: 450, packUnit: 'g', priceByStore: { lidl: 5.5, kaufland: 6.0, carrefour: 6.5, penny: 5.7, mega_image: 6.9 }, macrosPer100: { kcal: 81, p: 5.4, c: 14.5, f: 0.4, fiber: 5.1 }, pantryDefault: false, flags: [] },
+  { id: 'porumb', name: 'Porumb dulce conservă', category: 'Leguminoase & Conserve', unit: 'g', packSize: 340, packUnit: 'g', priceByStore: { lidl: 4.4, kaufland: 4.9, carrefour: 5.3, penny: 4.6, mega_image: 5.6 }, macrosPer100: { kcal: 86, p: 3.2, c: 19.0, f: 1.2, fiber: 2.4 }, pantryDefault: true, flags: [] },
+  { id: 'masline', name: 'Măsline negre fără sâmburi', category: 'Leguminoase & Conserve', unit: 'g', packSize: 200, packUnit: 'g', priceByStore: { lidl: 5.9, kaufland: 6.4, carrefour: 6.9, penny: 6.1, mega_image: 7.3 }, macrosPer100: { kcal: 115, p: 0.8, c: 6.3, f: 10.7, fiber: 3.2 }, pantryDefault: true, flags: [] },
+  { id: 'portocale', name: 'Portocale', category: 'Legume & Fructe', unit: 'g', packSize: 1000, packUnit: 'g', priceByStore: { lidl: 6.5, kaufland: 6.9, carrefour: 7.5, penny: 6.7, mega_image: 8.0 }, macrosPer100: { kcal: 47, p: 0.9, c: 11.8, f: 0.1, fiber: 2.4 }, pantryDefault: false, flags: [] },
+  { id: 'fructe-padure', name: 'Fructe de pădure congelate', category: 'Legume & Fructe', unit: 'g', packSize: 300, packUnit: 'g', priceByStore: { lidl: 9.9, kaufland: 10.8, carrefour: 11.5, penny: 10.2, mega_image: 12.2 }, macrosPer100: { kcal: 52, p: 1.0, c: 12.0, f: 0.4, fiber: 4.5 }, pantryDefault: false, flags: [] },
+  { id: 'seminte-chia', name: 'Semințe de chia / in', category: 'Uleiuri & Cămară', unit: 'g', packSize: 200, packUnit: 'g', priceByStore: { lidl: 7.9, kaufland: 8.5, carrefour: 9.2, penny: 8.1, mega_image: 9.8 }, macrosPer100: { kcal: 486, p: 16.5, c: 42.1, f: 30.7, fiber: 34.4 }, pantryDefault: false, flags: [] },
+  { id: 'unt-arahide', name: 'Unt de arahide', category: 'Uleiuri & Cămară', unit: 'g', packSize: 350, packUnit: 'g', priceByStore: { lidl: 11.9, kaufland: 12.9, carrefour: 13.8, penny: 12.3, mega_image: 14.6 }, macrosPer100: { kcal: 588, p: 25.0, c: 20.0, f: 50.0, fiber: 6.0 }, pantryDefault: false, flags: [] },
+  { id: 'ulei-floarea-soarelui', name: 'Ulei floarea-soarelui', category: 'Uleiuri & Cămară', unit: 'ml', packSize: 1000, packUnit: 'ml', priceByStore: { lidl: 7.2, kaufland: 7.6, carrefour: 8.1, penny: 7.4, mega_image: 8.6 }, macrosPer100: { kcal: 884, p: 0.0, c: 0.0, f: 100.0, fiber: 0 }, pantryDefault: true, flags: [] },
+  { id: 'otet', name: 'Oțet de mere / balsamic', category: 'Uleiuri & Cămară', unit: 'ml', packSize: 500, packUnit: 'ml', priceByStore: { lidl: 5.5, kaufland: 5.9, carrefour: 6.4, penny: 5.7, mega_image: 6.8 }, macrosPer100: { kcal: 21, p: 0.0, c: 0.9, f: 0.0, fiber: 0 }, pantryDefault: true, flags: [] },
+  { id: 'mustar', name: 'Muștar clasic', category: 'Uleiuri & Cămară', unit: 'g', packSize: 300, packUnit: 'g', priceByStore: { lidl: 4.5, kaufland: 4.9, carrefour: 5.3, penny: 4.7, mega_image: 5.6 }, macrosPer100: { kcal: 66, p: 4.4, c: 5.3, f: 3.3, fiber: 3.0 }, pantryDefault: true, flags: [] },
+  { id: 'sos-soia', name: 'Sos de soia', category: 'Uleiuri & Cămară', unit: 'ml', packSize: 150, packUnit: 'ml', priceByStore: { lidl: 6.9, kaufland: 7.5, carrefour: 8.1, penny: 7.1, mega_image: 8.6 }, macrosPer100: { kcal: 53, p: 8.1, c: 4.9, f: 0.6, fiber: 0.8 }, pantryDefault: true, flags: ['gluten'] },
+  { id: 'cacao', name: 'Cacao pudră', category: 'Uleiuri & Cămară', unit: 'g', packSize: 100, packUnit: 'g', priceByStore: { lidl: 5.5, kaufland: 5.9, carrefour: 6.4, penny: 5.7, mega_image: 6.8 }, macrosPer100: { kcal: 228, p: 19.6, c: 57.9, f: 13.7, fiber: 33.2 }, pantryDefault: true, flags: [] }
+];
+
+const existing = new Set(data.items.map((i) => i.id));
+let added = 0;
+for (const item of EXTRA) {
+  if (!existing.has(item.id)) {
+    data.items.push(item);
+    added++;
+  }
+}
+
+fs.writeFileSync(file, JSON.stringify(data, null, 2));
+console.log(`Adaugate ${added} ingrediente noi. Total acum: ${data.items.length}`);
