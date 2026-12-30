@@ -15718,6 +15718,3684 @@
         "faraLactoza": true,
         "faraOu": true
       }
+    },
+    {
+      "id": "r325",
+      "title": "Ciorbă țărănească de post cu legume și cartofi",
+      "meal_type": "Prânz",
+      "prep_min": 35,
+      "servings": 4,
+      "cuisine": "Românească",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Tradițional"
+      ],
+      "items": [
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "morcovi",
+          "qty": 150
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 100
+        },
+        {
+          "ing": "cartofi",
+          "qty": 400
+        },
+        {
+          "ing": "rosii-cuburi",
+          "qty": 200
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 30
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Curăță și toacă mărunt ceapa, morcovi și ardeiul gras.",
+        "Călește legumele în uleiul de floarea-soarelui până se înmoaie ușor.",
+        "Adaugă cartofii tăiați cubulețe și toarnă apă fierbinte.",
+        "Fierbe la foc mediu timp de 20 de minute.",
+        "Adaugă roșiile cuburi conservă și mai lasă să dea în clocot 5 minute.",
+        "Asezonează cu sare și piper după gust, apoi acrește cu zeamă de lămâie."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r326",
+      "title": "Mâncare de mazăre verde de post cu sos de roșii",
+      "meal_type": "Prânz",
+      "prep_min": 30,
+      "servings": 3,
+      "cuisine": "Românească",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Comfort Food"
+      ],
+      "items": [
+        {
+          "ing": "mazare",
+          "qty": 400
+        },
+        {
+          "ing": "ceapa",
+          "qty": 120
+        },
+        {
+          "ing": "morcovi",
+          "qty": 100
+        },
+        {
+          "ing": "bulion",
+          "qty": 50
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 30
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Călește ceapa tăiată mărunt și morcovul dat prin răzătoare în ulei.",
+        "Adaugă mazărea verde congelată și amestecă bine.",
+        "Toarnă apă cât să acopere legumele și fierbe cu capac timp de 15 minute.",
+        "Desfă bulionul în puțină apă și adaugă-l în oală împreună cu usturoiul pisat.",
+        "Fierbe încă 5 minute până scade sosul și potrivește de sare și piper."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r327",
+      "title": "Tocăniță mediteraneană de vinete cu roșii și usturoi",
+      "meal_type": "Prânz",
+      "prep_min": 40,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Mediteranean"
+      ],
+      "items": [
+        {
+          "ing": "vinete",
+          "qty": 500
+        },
+        {
+          "ing": "rosii",
+          "qty": 300
+        },
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "usturoi",
+          "qty": 15
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 40
+        }
+      ],
+      "steps": [
+        "Taie vinetele cuburi mari și ceapa julien.",
+        "Călește ceapa și usturoiul feliat în uleiul de măsline.",
+        "Adaugă cuburile de vinete și rumenește-le pe toate părțile.",
+        "Pune roșiile proaspete tăiate cuburi și acoperă cratița cu un capac.",
+        "Lasă să scadă la foc mic 25 de minute, potrivind de sare și piper."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r328",
+      "title": "Iahnie rapidă de fasole cu ceapă călită și bulion",
+      "meal_type": "Prânz",
+      "prep_min": 20,
+      "servings": 3,
+      "cuisine": "Românească",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Bogat în proteine"
+      ],
+      "items": [
+        {
+          "ing": "fasole",
+          "qty": 800
+        },
+        {
+          "ing": "ceapa",
+          "qty": 150
+        },
+        {
+          "ing": "bulion",
+          "qty": 80
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 40
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Toacă ceapa mărunt și călește-o în ulei până devine aurie.",
+        "Adaugă fasolea boabe din conservă (clătită în prealabil) și bulionul.",
+        "Completează cu puțină apă și usturoiul pisat.",
+        "Lasă să țină un clocot de 10 minute pentru a se omogeniza aromele.",
+        "Condimentează cu sare și piper negru măcinat."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r329",
+      "title": "Paste mediteraneene cu roșii, măsline și usturoi",
+      "meal_type": "Prânz",
+      "prep_min": 20,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "paste",
+          "qty": 200
+        },
+        {
+          "ing": "rosii",
+          "qty": 250
+        },
+        {
+          "ing": "masline",
+          "qty": 60
+        },
+        {
+          "ing": "usturoi",
+          "qty": 15
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Fierbe pastele integrale conform instrucțiunilor de pe ambalaj.",
+        "Într-o tigaie, încinge uleiul de măsline și sotează usturoiul feliat.",
+        "Adaugă roșiile tăiate cubulețe și măslinele fără sâmburi.",
+        "Gătește sosul timp de 8 minute până se formează o pastă aromată.",
+        "Adaugă pastele scurse direct în tigaie, amestecă bine și servește."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r330",
+      "title": "Terci cremos de ovăz cu lapte de soia și mere rase",
+      "meal_type": "Mic dejun",
+      "prep_min": 10,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Mic Dejun"
+      ],
+      "items": [
+        {
+          "ing": "ovaz",
+          "qty": 50
+        },
+        {
+          "ing": "lapte-soia",
+          "qty": 200
+        },
+        {
+          "ing": "mere",
+          "qty": 120
+        },
+        {
+          "ing": "miere",
+          "qty": 15
+        },
+        {
+          "ing": "nuci",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Pune fulgii de ovăz și laptele de soia într-o cratiță mică la foc mediu.",
+        "Amestecă constant timp de 5-7 minute până când ovazul absoarbe lichidul și devine cremos.",
+        "Toarnă terciul într-un bol.",
+        "Adaugă mărul dat prin răzătoare, mierea și nucile românești mărunțite deasupra."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r331",
+      "title": "Salată mediteraneană crocantă cu năut și castraveți",
+      "meal_type": "Prânz",
+      "prep_min": 15,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Salată"
+      ],
+      "items": [
+        {
+          "ing": "naut",
+          "qty": 400
+        },
+        {
+          "ing": "castraveti",
+          "qty": 200
+        },
+        {
+          "ing": "rosii",
+          "qty": 200
+        },
+        {
+          "ing": "ceapa",
+          "qty": 50
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 30
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Clătește năutul din conservă și scurge-l bine.",
+        "Taie castraveții și roșiile în cuburi potrivite.",
+        "Toacă ceapa mărunt (sau julien subțire).",
+        "Combină toate ingredientele într-un bol mare.",
+        "Condimentează cu sare, ulei de măsline și zeamă proaspătă de lămâie."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r332",
+      "title": "Smoothie energizant de banană cu unt de arahide și lapte de soia",
+      "meal_type": "Mic dejun",
+      "prep_min": 5,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Mic Dejun"
+      ],
+      "items": [
+        {
+          "ing": "banana",
+          "qty": 120
+        },
+        {
+          "ing": "unt-arahide",
+          "qty": 30
+        },
+        {
+          "ing": "lapte-soia",
+          "qty": 250
+        },
+        {
+          "ing": "cacao",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Curăță banana și rupe-o bucăți în vasul unui blender.",
+        "Adaugă untul de arahide, pudra de cacao și laptele de soia.",
+        "Mixează la viteză mare până obții o textură fină, omogenă și cremoasă.",
+        "Toarnă în pahar și savurează imediat."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r333",
+      "title": "Tocăniță de ciuperci champignon cu mămăligă caldă",
+      "meal_type": "Cină",
+      "prep_min": 25,
+      "servings": 2,
+      "cuisine": "Românească",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Tradițional"
+      ],
+      "items": [
+        {
+          "ing": "ciuperci",
+          "qty": 500
+        },
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 30
+        },
+        {
+          "ing": "malai",
+          "qty": 150
+        }
+      ],
+      "steps": [
+        "Fierbe 500 ml de apă cu sare, apoi adaugă mălaiul în ploaie pentru a face mămăliga.",
+        "Curăță și taie ciupercile felii, iar ceapa toacă-mărunt.",
+        "Călește ceapa și usturoiul în ulei, apoi adaugă ciupercile.",
+        "Lasă-le să lase apă și să scadă până se rumenesc frumos.",
+        "Asezonează cu sare și piper și servește alături de mămăligă caldă."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r334",
+      "title": "Tofu sotat cu fasole verde și sos de soia",
+      "meal_type": "Cină",
+      "prep_min": 20,
+      "servings": 2,
+      "cuisine": "Internațională",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Bogat în proteine"
+      ],
+      "items": [
+        {
+          "ing": "tofu",
+          "qty": 200
+        },
+        {
+          "ing": "fasole-verde",
+          "qty": 300
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        },
+        {
+          "ing": "sos-soia",
+          "qty": 30
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Taie brânza tofu în cuburi potrivite.",
+        "Încinge uleiul într-o tigaie și rumenește cuburile de tofu pe toate părțile.",
+        "Adaugă fasolea verde păstăi (opărită în prealabil 5 minute) și usturoiul pisat.",
+        "Toarnă sosul de soia și sotează totul împreună timp de 5 minute.",
+        "Servește cald."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r335",
+      "title": "Salată proaspătă de morcovi rași cu mere și lămâie",
+      "meal_type": "Gustare",
+      "prep_min": 10,
+      "servings": 2,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Raw"
+      ],
+      "items": [
+        {
+          "ing": "morcovi",
+          "qty": 250
+        },
+        {
+          "ing": "mere",
+          "qty": 150
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        },
+        {
+          "ing": "nuci",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Curăță morcofii și merele de coajă.",
+        "Dă-le prin răzătoarea mică sau medie într-un bol larg.",
+        "Adaugă zeama proaspătă storsă de la lămâie.",
+        "Presară nuci românești măcinate grosier deasupra și amestecă."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r336",
+      "title": "Paste cu sos marinat de roșii și ciuperci",
+      "meal_type": "Prânz",
+      "prep_min": 25,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Paste"
+      ],
+      "items": [
+        {
+          "ing": "paste",
+          "qty": 200
+        },
+        {
+          "ing": "ciuperci",
+          "qty": 200
+        },
+        {
+          "ing": "rosii-cuburi",
+          "qty": 300
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Fierbe pastele conform instrucțiunilor de pe ambalaj.",
+        "Călește usturoiul feliat și ciupercile tăiate felii în uleiul de măsline.",
+        "Adaugă roșiile cuburi conservă și fierbe sosul la foc mic 10 minute.",
+        "Condimentează cu sare și piper.",
+        "Încorporează pastele scurse direct în sos și amestecă bine."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r337",
+      "title": "Cartofi copți la cuptor cu usturoi și rozmarin",
+      "meal_type": "Prânz",
+      "prep_min": 35,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Cuptor"
+      ],
+      "items": [
+        {
+          "ing": "cartofi",
+          "qty": 600
+        },
+        {
+          "ing": "usturoi",
+          "qty": 15
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 40
+        },
+        {
+          "ing": "otet",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Curăță cartofii și taie-i în wedges (felii groase).",
+        "Așază cartofii într-o tavă tapetată cu hârtie de copt.",
+        "Stropește-i cu ulei de măsline, oțet și presară usturoiul dat pe răzătoarea mică.",
+        "Amestecă bine și coace la 200°C timp de 30-35 de minute până devin rumeni și crocanți."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r338",
+      "title": "Salată crocantă de varză albă cu morcov și oțet",
+      "meal_type": "Gustare",
+      "prep_min": 15,
+      "servings": 3,
+      "cuisine": "Românească",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Salată"
+      ],
+      "items": [
+        {
+          "ing": "varza",
+          "qty": 400
+        },
+        {
+          "ing": "morcovi",
+          "qty": 100
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 20
+        },
+        {
+          "ing": "otet",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Toacă varza albă fin și presară puțină sare, apoi frământă-o ușor cu mâinile să se înmoaie.",
+        "Dă morcovul prin răzătoarea mare și adaugă-l peste varză.",
+        "Condimentează cu ulei de floarea-soarelui și oțet de mere.",
+        "Amestecă energic și lasă 5 minute înainte de servire."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r339",
+      "title": "Supă cremă fină de morcovi cu usturoi",
+      "meal_type": "Prânz",
+      "prep_min": 30,
+      "servings": 2,
+      "cuisine": "Internațională",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Supă"
+      ],
+      "items": [
+        {
+          "ing": "morcovi",
+          "qty": 500
+        },
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 30
+        },
+        {
+          "ing": "paine-secara",
+          "qty": 80
+        }
+      ],
+      "steps": [
+        "Curăță și taie morcovii și ceapa în bucăți mari.",
+        "Călește legumele în uleiul de măsline timp de 5 minute.",
+        "Toarnă apă fierbinte cât să le acopere și fierbe-le până se înmoaie complet.",
+        "Mixează totul cu un blender vertical până obții o cremă fină. Asezonează cu sare și piper.",
+        "Servește cu crutoane făcute din pâine de secară."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r340",
+      "title": "Budincă simplă de ovăz cu semințe de chia și fructe",
+      "meal_type": "Mic dejun",
+      "prep_min": 10,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Mic Dejun"
+      ],
+      "items": [
+        {
+          "ing": "ovaz",
+          "qty": 40
+        },
+        {
+          "ing": "seminte-chia",
+          "qty": 15
+        },
+        {
+          "ing": "lapte-soia",
+          "qty": 200
+        },
+        {
+          "ing": "fructe-padure",
+          "qty": 60
+        },
+        {
+          "ing": "miere",
+          "qty": 15
+        }
+      ],
+      "steps": [
+        "Într-un borcan sau bol, combină fulgii de ovăz, semințele de chia și laptele de soia.",
+        "Adaugă mierea și amestecă foarte bine.",
+        "Lasă la frigider cel puțin 30 de minute (sau Peste noapte).",
+        "Înainte de consum, adaugă deasupra fructele de pădure decongelate."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r341",
+      "title": "Salată colorată de porumb cu ardei gras și lămâie",
+      "meal_type": "Gustare",
+      "prep_min": 10,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "porumb",
+          "qty": 300
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 150
+        },
+        {
+          "ing": "ceapa",
+          "qty": 40
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 20
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Scurge porumbul dulce din conservă și pune-l într-un bol.",
+        "Taie ardeiul gras în cuburi mici, iar ceapa toacă-o foarte fin.",
+        "Adaugă legumele peste porumb.",
+        "Condimentează cu sare, ulei de măsline extravirgin și zeamă de lămâie.",
+        "Amestecă și servește ca gustare răcoroasă."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r342",
+      "title": "Terci cald de hrișcă cu banană și cacao",
+      "meal_type": "Mic dejun",
+      "prep_min": 15,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Post",
+        "Vegan",
+        "Mic Dejun"
+      ],
+      "items": [
+        {
+          "ing": "hrisca",
+          "qty": 60
+        },
+        {
+          "ing": "lapte-soia",
+          "qty": 220
+        },
+        {
+          "ing": "banana",
+          "qty": 100
+        },
+        {
+          "ing": "cacao",
+          "qty": 10
+        },
+        {
+          "ing": "miere",
+          "qty": 15
+        }
+      ],
+      "steps": [
+        "Clătește hrișca în apă rece.",
+        "Pune hrișca împreună cu laptele de soia într-o cratiță la foc mic.",
+        "Fierbe timp de 10-12 minute până când boabele de hrișcă s-au înmuiat și au absorbit lichidul.",
+        "Adaugă pudra de cacao și mierea, amestecând bine.",
+        "Decorează cu rondele de banană deasupra."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r343",
+      "title": "Ciorbă de perișoare românească",
+      "meal_type": "Prânz",
+      "prep_min": 40,
+      "servings": 4,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Ciorbă"
+      ],
+      "items": [
+        {
+          "ing": "carne-vita",
+          "qty": 300
+        },
+        {
+          "ing": "orez",
+          "qty": 50
+        },
+        {
+          "ing": "ceapa",
+          "qty": 150
+        },
+        {
+          "ing": "morcovi",
+          "qty": 150
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 100
+        },
+        {
+          "ing": "rosii-cuburi",
+          "qty": 200
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 30
+        },
+        {
+          "ing": "oua",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Toacă mărunt jumătate din ceapă și morcovii și Călește-le în ulei cu puțină apă.",
+        "Adaugă apă caldă și lasă legumele să fiarbă la foc mediu.",
+        "Amestecă carnea tocată cu orezul spălat, oul, restul de ceapă tocată fin, sare și piper.",
+        "Formează perișoare mici cu mâinile umede și adaugă-le în ciorbă.",
+        "Pune roșiile cuburi și lasă totul să fiarbă încă 15 minute, apoi potrivește gustul."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r344",
+      "title": "Mămăligă cu brânză și smântână",
+      "meal_type": "Prânz",
+      "prep_min": 20,
+      "servings": 2,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Economic"
+      ],
+      "items": [
+        {
+          "ing": "malai",
+          "qty": 200
+        },
+        {
+          "ing": "branza-vacii",
+          "qty": 200
+        },
+        {
+          "ing": "smantana",
+          "qty": 100
+        },
+        {
+          "ing": "unt",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Pune 750 ml de apă cu un praf de sare la fiert într-o oală.",
+        "Când apa clotește, adaugă mălaiul în ploaie, amestecând continuu cu un tel pentru a evita cocoloașele.",
+        "Fierbe mămăliga la foc mic timp de 10-12 minute, amestecând din când în când.",
+        "Încorporează untul la final pentru cremozitate.",
+        "Servește mămăliga fierbinte cu brânză de vaci sfărâmată deasupra și smântână din belșug."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r345",
+      "title": "Tocăniță de cartofi cu afumătură vegetală și ceapă",
+      "meal_type": "Prânz",
+      "prep_min": 35,
+      "servings": 3,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Mâncare gătită"
+      ],
+      "items": [
+        {
+          "ing": "cartofi",
+          "qty": 800
+        },
+        {
+          "ing": "ceapa",
+          "qty": 200
+        },
+        {
+          "ing": "morcovi",
+          "qty": 100
+        },
+        {
+          "ing": "bulion",
+          "qty": 70
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 40
+        },
+        {
+          "ing": "usturoi",
+          "qty": 15
+        }
+      ],
+      "steps": [
+        "Curăță cartofii și taie-i cuburi mari, iar morcovii felii.",
+        "Călește ceapa tăiată mărunt și morcovii în uleiul de floarea-soarelui până devin moi.",
+        "Adaugă bulionul dizolvat în puțină apă și cartofii.",
+        "Toarnă apă cât să acopere totul, adaugă usturoiul zdrobit și lasă la fiert sub capac 25 de minute.",
+        "Potrivește de sare și piper și servește caldă."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r346",
+      "title": "Sarmale economică în foi de varză cu orez și ciuperci",
+      "meal_type": "Prânz",
+      "prep_min": 60,
+      "servings": 4,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Cuptor"
+      ],
+      "items": [
+        {
+          "ing": "varza",
+          "qty": 800
+        },
+        {
+          "ing": "ciuperci",
+          "qty": 300
+        },
+        {
+          "ing": "orez",
+          "qty": 100
+        },
+        {
+          "ing": "ceapa",
+          "qty": 150
+        },
+        {
+          "ing": "morcovi",
+          "qty": 100
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 40
+        },
+        {
+          "ing": "bulion",
+          "qty": 50
+        }
+      ],
+      "steps": [
+        "Toacă ciupercile și ceapa mărunt, apoi călește-le în puțin ulei cu morcovul dat pe răzătoare.",
+        "Adaugă orezul spălat, sare, piper și amestecă bine umplutura.",
+        "Pregătește foile de varză albă, îndepărtând nervurile groase.",
+        "Împachetează sarmalele și așază-le într-o oală de lut sau cratiță, având la bază varză tocată.",
+        "Toarnă bulionul dizolvat în apă și dă la cuptor la foc moderat pentru 1.5 ore."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r347",
+      "title": "Ciorbă rădăuțeană simplificată cu pui",
+      "meal_type": "Prânz",
+      "prep_min": 50,
+      "servings": 4,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Ciorbă"
+      ],
+      "items": [
+        {
+          "ing": "pulpe-pui",
+          "qty": 400
+        },
+        {
+          "ing": "morcovi",
+          "qty": 200
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 100
+        },
+        {
+          "ing": "ceapa",
+          "qty": 150
+        },
+        {
+          "ing": "usturoi",
+          "qty": 30
+        },
+        {
+          "ing": "iaurt-grecesc",
+          "qty": 150
+        },
+        {
+          "ing": "oua",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Fierbe pulpele de pui în 2 litri de apă cu sare, îndepărtând spuma.",
+        "Adaugă morcovii, ceapa și ardeiul lăsate întregi sau tăiate mare. Când sunt fierte, scoate carnea și legumele.",
+        "Taie carnea fâșii și pune-o înapoi în supă.",
+        "Amestecă iaurtul grecesc cu gălbenușul de ou, usturoiul pisat și zeama de lămâie.",
+        "Toarnă treptat ciorbă fierbinte peste dresul de iaurt, apoi încorporează totul în oală."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r348",
+      "title": "Chifteluțe marinate românești cu sos roșu",
+      "meal_type": "Prânz",
+      "prep_min": 45,
+      "servings": 4,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Cuptor"
+      ],
+      "items": [
+        {
+          "ing": "carne-vita",
+          "qty": 400
+        },
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "usturoi",
+          "qty": 20
+        },
+        {
+          "ing": "oua",
+          "qty": 1
+        },
+        {
+          "ing": "bulion",
+          "qty": 150
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 30
+        },
+        {
+          "ing": "paine-secara",
+          "qty": 50
+        }
+      ],
+      "steps": [
+        "Înmoaie pâinea în puțină apă și stoarce-o bine.",
+        "Amestecă carnea de vită tocată cu pâinea, jumătate din ceapă tocată fin, ou, sare și piper.",
+        "Formează chifteluțe mici, așază-le în tavă și coace-le la cuptor timp de 20 de minute.",
+        "Separat, călește restul de ceapă și usturoiul, adaugă bulionul și 300 ml apă, făcând un sos.",
+        "Pune chifteluțele coapte în sosul roșu și mai dă la cuptor 10 minute."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r349",
+      "title": "Supă de găluște cu griș și zarzavat",
+      "meal_type": "Prânz",
+      "prep_min": 35,
+      "servings": 4,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Supă"
+      ],
+      "items": [
+        {
+          "ing": "morcovi",
+          "qty": 150
+        },
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 80
+        },
+        {
+          "ing": "oua",
+          "qty": 1
+        },
+        {
+          "ing": "malai",
+          "qty": 50
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Fierbe morcovii, ceapa și ardeiul tăiate mărunt în 1.5 litri de apă cu sare.",
+        "Pentru găluște, bate albușul spumă, adaugă gălbenușul, apoi încorporează treptat mălaiul (grișat) până obții o compoziție lejeră.",
+        "Ia cu lingura din compoziție și pune găluștele în supa care fierbe încet.",
+        "Pune un capac și lasă să fiarbă 10 minute la foc mic.",
+        "Servește supa caldă, presărată cu verdeață dacă dorești."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r350",
+      "title": "Musaca economică de cartofi cu legume",
+      "meal_type": "Prânz",
+      "prep_min": 50,
+      "servings": 4,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Cuptor"
+      ],
+      "items": [
+        {
+          "ing": "cartofi",
+          "qty": 800
+        },
+        {
+          "ing": "carne-vita",
+          "qty": 300
+        },
+        {
+          "ing": "ceapa",
+          "qty": 150
+        },
+        {
+          "ing": "rosii-cuburi",
+          "qty": 200
+        },
+        {
+          "ing": "oua",
+          "qty": 2
+        },
+        {
+          "ing": "iaurt-grecesc",
+          "qty": 150
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Fierbe cartofii în coajă, curăță-i și taie-i felii potrivite.",
+        "Călește ceapa tocată, adaugă carnea tocată de vită și roșiile cuburi, lăsând totul să scadă.",
+        "Într-o tavă unsă cu ulei, așază un strat de felii de cartofi, adaugă compoziția de carne, apoi acoperă cu restul de cartofi.",
+        "Bate iaurtul grecesc cu ouăle și toarnă deasupra musacalei.",
+        "Coace la cuptor la 180°C timp de 30 de minute până se rumenește frumos."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r351",
+      "title": "Iahnie de fasole românească cu ceapă",
+      "meal_type": "Prânz",
+      "prep_min": 25,
+      "servings": 3,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Mâncare gătită"
+      ],
+      "items": [
+        {
+          "ing": "fasole",
+          "qty": 500
+        },
+        {
+          "ing": "ceapa",
+          "qty": 200
+        },
+        {
+          "ing": "bulion",
+          "qty": 100
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 40
+        },
+        {
+          "ing": "usturoi",
+          "qty": 15
+        }
+      ],
+      "steps": [
+        "Toacă ceapa solzișori și călește-o în ulei până devine aurie.",
+        "Adaugă bulionul și puțină apă caldă peste ceapă.",
+        "Clătește fasolea boabe din conservă și adaugă-o în cratiță.",
+        "Pune usturoiul pisat, sare, piper și lasă totul să scadă la foc mic timp de 15 minute.",
+        "Servește iahnia caldă, simplă sau cu murături."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r352",
+      "title": "Budincă caldă de brânză de vaci cu smântână la cuptor",
+      "meal_type": "Mic dejun",
+      "prep_min": 30,
+      "servings": 3,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Cuptor"
+      ],
+      "items": [
+        {
+          "ing": "branza-vacii",
+          "qty": 300
+        },
+        {
+          "ing": "oua",
+          "qty": 2
+        },
+        {
+          "ing": "smantana",
+          "qty": 100
+        },
+        {
+          "ing": "miere",
+          "qty": 30
+        },
+        {
+          "ing": "malai",
+          "qty": 40
+        }
+      ],
+      "steps": [
+        "Mixează brânza de vaci cu ouăle, mierea și smântâna.",
+        "Încorporează mălaiul grișat pentru a lega compoziția.",
+        "Toarnă amestecul într-o tavă mică unsă cu puțin unt.",
+        "Coace la cuptor la 180°C pentru 25 de minute până devine aurie deasupra.",
+        "Servește caldă, perfectă pentru micul dejun."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r353",
+      "title": "Omletă românească țărănească cu ceapă și brânză",
+      "meal_type": "Mic dejun",
+      "prep_min": 15,
+      "servings": 2,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "oua",
+          "qty": 4
+        },
+        {
+          "ing": "ceapa",
+          "qty": 80
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 60
+        },
+        {
+          "ing": "branza-feta",
+          "qty": 60
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Toacă ceapa și ardeiul gras mărunt.",
+        "Călește legumele în tigaie cu puțin ulei până se înmoaie.",
+        "Bate ouăle într-un bol cu un praf de sare.",
+        "Toarnă ouăle Peste legume și presară brânza telemea sfărâmată.",
+        "Gătește omleta la foc mic până se leagă și este gata de servit."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r354",
+      "title": "Dovlecei pane crocanți cu usturoi",
+      "meal_type": "Cină",
+      "prep_min": 25,
+      "servings": 2,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Cină"
+      ],
+      "items": [
+        {
+          "ing": "dovlecel",
+          "qty": 400
+        },
+        {
+          "ing": "oua",
+          "qty": 1
+        },
+        {
+          "ing": "malai",
+          "qty": 50
+        },
+        {
+          "ing": "usturoi",
+          "qty": 15
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 40
+        }
+      ],
+      "steps": [
+        "Taie dovleceii în felii rotunde, potrivite ca grosime, și presară-le sare.",
+        "Bate oul într-un bol, iar în altul pune mălaiul.",
+        "Treci feliile de dovlecel prin ou, apoi prin mălai.",
+        "Prăjește-le în ulei încins până devin rumene și crocante pe ambele părți.",
+        "Servește calde cu un sos simplu de usturoi pisat."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r355",
+      "title": "Mâncare de mazăre cu pui și sos de roșii",
+      "meal_type": "Prânz",
+      "prep_min": 35,
+      "servings": 3,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Mâncare gătită"
+      ],
+      "items": [
+        {
+          "ing": "mazare",
+          "qty": 400
+        },
+        {
+          "ing": "pulpe-pui",
+          "qty": 300
+        },
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "morcovi",
+          "qty": 100
+        },
+        {
+          "ing": "bulion",
+          "qty": 50
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Călește ceapa tocată și morcovul dat pe răzătoare în ulei.",
+        "Adaugă bucățile de pui și prăjește-le ușor pe toate părțile.",
+        "Pune mazărea verde congelată și bulionul dizolvat în apă caldă.",
+        "Fierbe la foc mic sub capac timp de 25 de minute până carnea și mazărea sunt fragede.",
+        "Potrivește de sare și piper."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r356",
+      "title": "Plăcintă simplă cu brânză de vaci la tavă",
+      "meal_type": "Cină",
+      "prep_min": 40,
+      "servings": 4,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Cuptor"
+      ],
+      "items": [
+        {
+          "ing": "branza-vacii",
+          "qty": 400
+        },
+        {
+          "ing": "oua",
+          "qty": 2
+        },
+        {
+          "ing": "smantana",
+          "qty": 100
+        },
+        {
+          "ing": "paine-secara",
+          "qty": 100
+        },
+        {
+          "ing": "unt",
+          "qty": 40
+        }
+      ],
+      "steps": [
+        "Pasează brânza de vaci și amestecă-o cu ouăle și smântâna.",
+        "Taie pâinea felii subțiri sau rupe-o bucățele mici pentru a forma baza tăvii.",
+        "Unge o tavă cu unt, așază un strat din pâine, apoi toarnă compoziția de brânză.",
+        "Nivelează frumos și adaugă restul de unt deasupra.",
+        "Coace la cuptor la 180°C timp de 30 de minute până se rumenește."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": false,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r357",
+      "title": "Cartofi copți umpluți cu brânză și smântână",
+      "meal_type": "Cină",
+      "prep_min": 45,
+      "servings": 2,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Cuptor"
+      ],
+      "items": [
+        {
+          "ing": "cartofi",
+          "qty": 600
+        },
+        {
+          "ing": "branza-feta",
+          "qty": 100
+        },
+        {
+          "ing": "smantana",
+          "qty": 80
+        },
+        {
+          "ing": "usturoi",
+          "qty": 15
+        },
+        {
+          "ing": "unt",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Spală cartofii foarte bine și coace-i în coajă la cuptor timp de 40 de minute.",
+        "Taie cartofii copți pe lungime și scoate o parte din miez cu o linguriță.",
+        "Amestecă miezul scos cu brânza sfărâmată, smântâna, usturoiul pisat și un cub mic de unt.",
+        "Umple din nou cartofii cu această compoziție cremoasă.",
+        "Mai dă la cuptor 5 minute pentru o crustă rumenă."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r358",
+      "title": "Supă cremă de cartofi cu crutoane de pâine",
+      "meal_type": "Prânz",
+      "prep_min": 30,
+      "servings": 3,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Supă"
+      ],
+      "items": [
+        {
+          "ing": "cartofi",
+          "qty": 600
+        },
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "morcovi",
+          "qty": 100
+        },
+        {
+          "ing": "unt",
+          "qty": 30
+        },
+        {
+          "ing": "paine-secara",
+          "qty": 80
+        }
+      ],
+      "steps": [
+        "Fierbe cartofii, ceapa și morcovii tăiați cuburi în apă cu sare până devin moi.",
+        "Scurge o parte din zeamă și pasează legumele cu blenderul vertical până obții o cremă fină.",
+        "Adaugă untul și amestecă bine.",
+        "Taie pâinea cubulețe și rumenește-o uscat în tigaie.",
+        "Servește supa caldă cu crutoane crocante deasupra."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": false,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r359",
+      "title": "Ardei umpluți cu orez și legume",
+      "meal_type": "Prânz",
+      "prep_min": 45,
+      "servings": 4,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Mâncare gătită"
+      ],
+      "items": [
+        {
+          "ing": "ardei-gras",
+          "qty": 4
+        },
+        {
+          "ing": "orez",
+          "qty": 120
+        },
+        {
+          "ing": "ceapa",
+          "qty": 150
+        },
+        {
+          "ing": "morcovi",
+          "qty": 100
+        },
+        {
+          "ing": "bulion",
+          "qty": 80
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Taie capacele ardeilor și curăță-i de semințe.",
+        "Călește ceapa și morcovul dat pe răzătoare în ulei, apoi adaugă orezul spălat și puțină apă.",
+        "Umple ardeii cu această compoziție de orez.",
+        "Așază ardeii într-o cratiță, toarnă bulionul dizolvat în apă și adaugă capacele ardeilor.",
+        "Fierbe la foc mic sau la cuptor timp de 40 de minute până orezul este fiert."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r360",
+      "title": "Salată de roșii cu brânză telemea și ceapă",
+      "meal_type": "Gustare",
+      "prep_min": 10,
+      "servings": 2,
+      "cuisine": "Românească",
+      "tags": [
+        "Tradițional",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "rosii",
+          "qty": 400
+        },
+        {
+          "ing": "ceapa",
+          "qty": 60
+        },
+        {
+          "ing": "branza-feta",
+          "qty": 80
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Spală roșiile și tăie-le felii potrivite.",
+        "Taie ceapa solzișori subțiri.",
+        "Amestecă roșiile și ceapa într-un bol, adaugă sare și uleiul de floarea-soarelui.",
+        "Presară deasupra brânza telemea tăiată cuburi.",
+        "Servește imediat alături de pâine proaspătă."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r361",
+      "title": "Bol fitness de pui cu năut și spanac",
+      "meal_type": "Prânz",
+      "prep_min": 20,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Proteine",
+        "Fibre",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "piept-pui",
+          "qty": 150
+        },
+        {
+          "ing": "naut",
+          "qty": 100
+        },
+        {
+          "ing": "spanac",
+          "qty": 50
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 10
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Taie pieptul de pui cubulețe și sotează-l în uleiul de măsline timp de 8-10 minute.",
+        "Adaugă năutul scurs și spanacul proaspăt în tigaie, amestecând până când spanac-ul se înmoaie.",
+        "Stropește totul cu suc de lămâie, asezonează cu sare și piper după gust și servește cald."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r362",
+      "title": "Mic dejun proteic cu ovăz, iaurt și nuci",
+      "meal_type": "Mic dejun",
+      "prep_min": 10,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Mic dejun",
+        "Proteine",
+        "Fibre"
+      ],
+      "items": [
+        {
+          "ing": "ovaz",
+          "qty": 50
+        },
+        {
+          "ing": "iaurt-grecesc",
+          "qty": 150
+        },
+        {
+          "ing": "nuci",
+          "qty": 20
+        },
+        {
+          "ing": "miere",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Pune fulgii de ovăz într-un bol adânc.",
+        "Adaugă iaurtul grecesc și mierea, apoi amestecă bine.",
+        "Decorează cu nuci românești zdrobite pentru un plus de textură și grăsimi sănătoase."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": false,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r363",
+      "title": "Salată caldă de ton cu fasole albă",
+      "meal_type": "Prânz",
+      "prep_min": 15,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Pește",
+        "Fibre",
+        "Proteine"
+      ],
+      "items": [
+        {
+          "ing": "ton-conserva",
+          "qty": 160
+        },
+        {
+          "ing": "fasole",
+          "qty": 200
+        },
+        {
+          "ing": "ceapa",
+          "qty": 50
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 15
+        },
+        {
+          "ing": "otet",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Clătește fasolea boabe din conservă și scurge-o bine.",
+        "Toacă ceapa mărunt și amestecă-o cu fasolea într-o tigaie, încălzind totul timp de 5 minute.",
+        "Adaugă tonul scurs, uleiul de măsline și oțetul, asezonează cu sare și piper, apoi servește."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r364",
+      "title": "Omletă rapidă cu brânză feta și spanac",
+      "meal_type": "Mic dejun",
+      "prep_min": 12,
+      "servings": 1,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Mic dejun",
+        "Proteine"
+      ],
+      "items": [
+        {
+          "ing": "oua",
+          "qty": 3
+        },
+        {
+          "ing": "branza-feta",
+          "qty": 50
+        },
+        {
+          "ing": "spanac",
+          "qty": 40
+        },
+        {
+          "ing": "unt",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Bate ouăle într-un bol cu puțin piper.",
+        "Topește untul într-o tigaie și sotează spanacul timp de 2 minute.",
+        "Toarnă ouăle bătute peste spanac, sfărâmă brânza feta deasupra și gătește omleta până este gata."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r365",
+      "title": "Cină lejeră de cod cu broccoli la abur",
+      "meal_type": "Cină",
+      "prep_min": 20,
+      "servings": 1,
+      "cuisine": "Internațională",
+      "tags": [
+        "Pește",
+        "Fitness"
+      ],
+      "items": [
+        {
+          "ing": "cod",
+          "qty": 200
+        },
+        {
+          "ing": "broccoli",
+          "qty": 150
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 10
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Gătește fileul de cod și bucățile de broccoli la abur sau la tigaie cu puțină apă timp de 12-15 minute.",
+        "Stropește pește și legumele cu ulei de măsline și suc proaspăt de lămâie.",
+        "Asezonează cu sare și piper înainte de servire."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r366",
+      "title": "Bol energetic cu tofu, quinoa și legume",
+      "meal_type": "Prânz",
+      "prep_min": 22,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Vegan",
+        "Proteine",
+        "Fibre"
+      ],
+      "items": [
+        {
+          "ing": "tofu",
+          "qty": 150
+        },
+        {
+          "ing": "quinoa",
+          "qty": 60
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 100
+        },
+        {
+          "ing": "sos-soia",
+          "qty": 15
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Fierbe quinoa în apă cu sare timp de 15 minute.",
+        "Taie tofu și ardeiul gras cuburi, apoi prăjește-le în uleiul de floarea-soarelui.",
+        "Adaugă sosul de soia peste tofu și legume, lasă să scadă 2 minute și amestecă totul cu quinoa fiartă."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r367",
+      "title": "Gustare dulce de iaurt cu semințe de chia și fructe de pădure",
+      "meal_type": "Gustare",
+      "prep_min": 5,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Gustare",
+        "Fibre"
+      ],
+      "items": [
+        {
+          "ing": "iaurt-grecesc",
+          "qty": 200
+        },
+        {
+          "ing": "seminte-chia",
+          "qty": 15
+        },
+        {
+          "ing": "fructe-padure",
+          "qty": 80
+        },
+        {
+          "ing": "miere",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Pune iaurtul grecesc într-un pahar sau bol.",
+        "Adaugă semințele de chia și mierea, amestecând ușor.",
+        "Deasupra adaugă fructele de pădure decongelate sau proaspete."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r368",
+      "title": "Salată caldă de curcan cu linte roșie",
+      "meal_type": "Prânz",
+      "prep_min": 25,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Proteine",
+        "Fibre"
+      ],
+      "items": [
+        {
+          "ing": "piept-curcan",
+          "qty": 200
+        },
+        {
+          "ing": "linte",
+          "qty": 100
+        },
+        {
+          "ing": "morcovi",
+          "qty": 80
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 15
+        },
+        {
+          "ing": "otet",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Fierbe linte roșie în apă cu sare timp de 15 minute.",
+        "Taie pieptul de curcan fâșii subțiri și morcovi julien, apoi sotează-le în uleiul de măsline.",
+        "Combină lintea scursă cu amestecul de curcan, asezonează cu oțet, sare și piper."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r369",
+      "title": "Paste integrale cu linte și sos de roșii",
+      "meal_type": "Cină",
+      "prep_min": 20,
+      "servings": 2,
+      "cuisine": "Internațională",
+      "tags": [
+        "Fibre",
+        "Proteine"
+      ],
+      "items": [
+        {
+          "ing": "paste",
+          "qty": 160
+        },
+        {
+          "ing": "linte",
+          "qty": 100
+        },
+        {
+          "ing": "rosii-cuburi",
+          "qty": 200
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Fierbe pastele integrale conform instrucțiunilor de pe pachet.",
+        "Într-o tigaie, călește usturoiul tocat în ulei de măsline, adaugă roșiile cuburi și lintea deja fiartă.",
+        "Lasă sosul să scadă 5 minute, apoi amestecă-l cu pastele scurse."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r370",
+      "title": "Mic dejun sățios cu brânză de vaci și avocado pe pâine de secară",
+      "meal_type": "Mic dejun",
+      "prep_min": 10,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Mic dejun",
+        "Proteine",
+        "Fibre"
+      ],
+      "items": [
+        {
+          "ing": "paine-secara",
+          "qty": 80
+        },
+        {
+          "ing": "branza-vacii",
+          "qty": 120
+        },
+        {
+          "ing": "avocado",
+          "qty": 1
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Prăjește ușor feliile de pâine de secară.",
+        "Pasează miezul de avocado cu puțin suc de lămâie, sare și piper.",
+        "Unge pâinea cu pasta de avocado și adaugă deasupra brânza de vaci degresată."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": false,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r371",
+      "title": "Salată de somon cu fasole verde și lămâie",
+      "meal_type": "Prânz",
+      "prep_min": 18,
+      "servings": 1,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Pește",
+        "Proteine"
+      ],
+      "items": [
+        {
+          "ing": "somon",
+          "qty": 150
+        },
+        {
+          "ing": "fasole-verde",
+          "qty": 150
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 10
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Gătește fileul de somon la tigaie fără ulei sau cu câteva picături, timp de 6-8 minute.",
+        "Fierbe fasolea verde în apă cu sare timp de 10 minute.",
+        "Amestecă fasolea cu somonul bucăți, asezonează cu ulei de măsline și suc de lămâie."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r372",
+      "title": "Tocăniță rapidă de vită cu ciuperci",
+      "meal_type": "Cină",
+      "prep_min": 25,
+      "servings": 2,
+      "cuisine": "Românească",
+      "tags": [
+        "Proteine",
+        "Carne"
+      ],
+      "items": [
+        {
+          "ing": "carne-vita",
+          "qty": 250
+        },
+        {
+          "ing": "ciuperci",
+          "qty": 200
+        },
+        {
+          "ing": "ceapa",
+          "qty": 80
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 15
+        },
+        {
+          "ing": "bulion",
+          "qty": 50
+        }
+      ],
+      "steps": [
+        "Călește ceapa tocată și ciupercile feliate în uleiul de floarea-soarelui.",
+        "Adaugă carnea tocată de vită și rumenește-o bine timp de 10 minute.",
+        "Pune bulionul și puțină apă, acoperă și fierbe totul la foc mic încă 10 minute."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r373",
+      "title": "Bol cald de hrișcă cu ou ochi și spanac",
+      "meal_type": "Prânz",
+      "prep_min": 20,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Proteine",
+        "Fibre"
+      ],
+      "items": [
+        {
+          "ing": "hrisca",
+          "qty": 70
+        },
+        {
+          "ing": "oua",
+          "qty": 2
+        },
+        {
+          "ing": "spanac",
+          "qty": 50
+        },
+        {
+          "ing": "unt",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Fierbe hrișca în apă cu sare (raport 1:2) timp de 12-15 minute.",
+        "Sotează spanacul în unt într-o tigaie mică până se înmoaie.",
+        "Prăjește două ouă ochiuri și așază-le deasupra bolului cu hrișcă și spanac."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r374",
+      "title": "Gustare sățioasă de kefir cu nuci și măr ras",
+      "meal_type": "Gustare",
+      "prep_min": 5,
+      "servings": 1,
+      "cuisine": "Românească",
+      "tags": [
+        "Gustare",
+        "Probiotic"
+      ],
+      "items": [
+        {
+          "ing": "kefir",
+          "qty": 250
+        },
+        {
+          "ing": "mere",
+          "qty": 100
+        },
+        {
+          "ing": "nuci",
+          "qty": 15
+        }
+      ],
+      "steps": [
+        "Toarnă kefirul într-un bol curat.",
+        "Rade mărul roșu pe răzătoarea mare și adaugă-l în kefir.",
+        "Presară nuci românești mărunțite și consumă imediat."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r375",
+      "title": "Salată mediteraneană cu năut și ardei gras",
+      "meal_type": "Prânz",
+      "prep_min": 12,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Vegan",
+        "Fibre"
+      ],
+      "items": [
+        {
+          "ing": "naut",
+          "qty": 200
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 150
+        },
+        {
+          "ing": "castraveti",
+          "qty": 150
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 15
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Scurge năutul din conservă și clătește-l bine.",
+        "Taie ardeiul gras și castraveții cubulețe.",
+        "Amestecă totul într-un bol, asezonează cu ulei de măsline, suc de lămâie, sare și piper."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r376",
+      "title": "Pui sote cu dovlecel și usturoi",
+      "meal_type": "Cină",
+      "prep_min": 18,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Proteine",
+        "Legume"
+      ],
+      "items": [
+        {
+          "ing": "piept-pui",
+          "qty": 160
+        },
+        {
+          "ing": "dovlecel",
+          "qty": 200
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Taie pieptul de pui și dovlecelul cuburi potrivite.",
+        "Încinge uleiul de măsline într-o tigaie și sotează puiul până se rumenește.",
+        "Adaugă dovlecelul și usturoiul pisat, gătind încă 6-7 minute până totul este fraged."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r377",
+      "title": "Omletă cu brânză de vaci și roșii proaspete",
+      "meal_type": "Mic dejun",
+      "prep_min": 10,
+      "servings": 1,
+      "cuisine": "Românească",
+      "tags": [
+        "Mic dejun",
+        "Proteine"
+      ],
+      "items": [
+        {
+          "ing": "oua",
+          "qty": 3
+        },
+        {
+          "ing": "branza-vacii",
+          "qty": 60
+        },
+        {
+          "ing": "rosii",
+          "qty": 100
+        },
+        {
+          "ing": "unt",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Bate ouăle cu o furculiță și amestecă-le cu brânza de vaci.",
+        "Topește untul în tigaie și toarnă compoziția, gătind omleta la foc mediu.",
+        "Servește alături de roșii proaspete tăiate felii."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r378",
+      "title": "Salată rapidă de sardine cu fasole boabe",
+      "meal_type": "Prânz",
+      "prep_min": 10,
+      "servings": 1,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Pește",
+        "Fibre",
+        "Proteine"
+      ],
+      "items": [
+        {
+          "ing": "sardine",
+          "qty": 100
+        },
+        {
+          "ing": "fasole",
+          "qty": 120
+        },
+        {
+          "ing": "ceapa",
+          "qty": 40
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 10
+        },
+        {
+          "ing": "otet",
+          "qty": 5
+        }
+      ],
+      "steps": [
+        "Scurge fasolea boabe din conservă și pune-o într-un bol.",
+        "Adaugă sardinele scurse de ulei și ceapa tăiată julien fin.",
+        "Stropește cu ulei de măsline și oțet, amestecă ușor și servește."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r379",
+      "title": "Porridge cald de ovăz cu lapte de soia și banană",
+      "meal_type": "Mic dejun",
+      "prep_min": 8,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Mic dejun",
+        "Fibre"
+      ],
+      "items": [
+        {
+          "ing": "ovaz",
+          "qty": 50
+        },
+        {
+          "ing": "lapte-soia",
+          "qty": 200
+        },
+        {
+          "ing": "banana",
+          "qty": 100
+        },
+        {
+          "ing": "cacao",
+          "qty": 5
+        }
+      ],
+      "steps": [
+        "Pune fulgii de ovăz și lapte de soia într-o cratiță mică, la foc mediu.",
+        "Fierbe timp de 5 minute, amestecând continuu până se îngroașă.",
+        "Toarnă în bol, adaugă banana tăiată felii și presară cacao deasupra."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r380",
+      "title": "Salată caldă de pui cu mazăre și morcovi",
+      "meal_type": "Cină",
+      "prep_min": 20,
+      "servings": 2,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Proteine",
+        "Fibre"
+      ],
+      "items": [
+        {
+          "ing": "pulpe-pui",
+          "qty": 250
+        },
+        {
+          "ing": "mazare",
+          "qty": 150
+        },
+        {
+          "ing": "morcovi",
+          "qty": 100
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 15
+        }
+      ],
+      "steps": [
+        "Taie carnea de pe pulpele de pui dezosate în fâșii și sotează-le în uleiul de măsline.",
+        "Adaugă morcovii rași și mazărea verde congelată, turnând 50 ml de apă.",
+        "Înăbușă totul sub capac timp de 12-15 minute până când legumele sunt moi și puiul este pătruns."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r381",
+      "title": "Paste mediteraneene cu ton și sos de roșii",
+      "meal_type": "Prânz",
+      "prep_min": 20,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Rapidd",
+        "Pește"
+      ],
+      "items": [
+        {
+          "ing": "paste",
+          "qty": 160
+        },
+        {
+          "ing": "ton-conserva",
+          "qty": 160
+        },
+        {
+          "ing": "rosii-cuburi",
+          "qty": 400
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 20
+        },
+        {
+          "ing": "masline",
+          "qty": 50
+        }
+      ],
+      "steps": [
+        "Fierbe pastele conform instrucțiunilor de pe ambalaj.",
+        "Călește usturoiul zdrobit în uleiul de măsline timp de 1 minut.",
+        "Adaugă roșiile cuburi și măslinele, lăsând sosul să scadă 10 minute.",
+        "Încorporează tonul scurs și pastele scurse, amestecă bine și servește cald."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r382",
+      "title": "Wok rapid cu curcan, legume și sos de soia",
+      "meal_type": "Cină",
+      "prep_min": 25,
+      "servings": 2,
+      "cuisine": "Internațională",
+      "tags": [
+        "Asian-Style",
+        "Curcan"
+      ],
+      "items": [
+        {
+          "ing": "piept-curcan",
+          "qty": 300
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 150
+        },
+        {
+          "ing": "morcovi",
+          "qty": 100
+        },
+        {
+          "ing": "dovlecel",
+          "qty": 150
+        },
+        {
+          "ing": "sos-soia",
+          "qty": 40
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 15
+        }
+      ],
+      "steps": [
+        "Taie curcanul și legumele fâșii subțiri.",
+        "Încinge uleiul într-un wok și prăjește bucățile de curcan până se rumenesc ușor.",
+        "Adaugă morcovii, ardeiul și dovlecelul, gătind la foc iute 5-7 minute.",
+        "Toarnă sosul de soia, amestecă bine și ia de pe foc după 2 minute."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r383",
+      "title": "Lipii mediteraneene cu humus de năut și legume",
+      "meal_type": "Mic dejun",
+      "prep_min": 15,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Vegetarian",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "lipii",
+          "qty": 2
+        },
+        {
+          "ing": "naut",
+          "qty": 200
+        },
+        {
+          "ing": "usturoi",
+          "qty": 5
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 20
+        },
+        {
+          "ing": "castraveti",
+          "qty": 100
+        },
+        {
+          "ing": "rosii",
+          "qty": 100
+        }
+      ],
+      "steps": [
+        "Mixează năutul scurs cu usturoiul și jumătate din uleiul de măsline până obții o pastă cremoasă.",
+        "Încălzește lipiile ușor într-o tigaie uscată.",
+        "Unge fiecare lipie cu pasta de năut obținută.",
+        "Adaugă felii de roșii și castraveți, rulează și servește."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r384",
+      "title": "Curry aromat cu linte roșie și spanac",
+      "meal_type": "Prânz",
+      "prep_min": 30,
+      "servings": 3,
+      "cuisine": "Internațională",
+      "tags": [
+        "Vegan",
+        "Sănătos"
+      ],
+      "items": [
+        {
+          "ing": "linte",
+          "qty": 200
+        },
+        {
+          "ing": "rosii-cuburi",
+          "qty": 400
+        },
+        {
+          "ing": "spanac",
+          "qty": 100
+        },
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Călește ceapa și usturoiul tocate în ulei până devin translucide.",
+        "Adaugă linte roșie spălată, roșiile cuburi și 400ml apă.",
+        "Fierbe la foc mic timp de 20 de minute până lintea devine moale.",
+        "Adaugă spanacul proaspăt în ultimele 3 minute și amestecă până se înmoaie."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r385",
+      "title": "Somon la tigaie cu broccoli aburit și lămâie",
+      "meal_type": "Cină",
+      "prep_min": 20,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Fitness",
+        "Pește"
+      ],
+      "items": [
+        {
+          "ing": "somon",
+          "qty": 350
+        },
+        {
+          "ing": "broccoli",
+          "qty": 300
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 15
+        }
+      ],
+      "steps": [
+        "Gătește bucățile de broccoli la abur timp de 8 minute.",
+        "Încinge uleiul de măsline într-o tigaie și rumenește fileurile de somon câte 4 minute pe fiecare parte.",
+        "Stropește peștele și broccoli-ul cu zeamă proaspătă de lămâie înainte de servire."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r386",
+      "title": "Salată grecească cu brânză feta și roșii",
+      "meal_type": "Gustare",
+      "prep_min": 10,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Fresh",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "branza-feta",
+          "qty": 150
+        },
+        {
+          "ing": "rosii",
+          "qty": 300
+        },
+        {
+          "ing": "castraveti",
+          "qty": 200
+        },
+        {
+          "ing": "ceapa",
+          "qty": 50
+        },
+        {
+          "ing": "masline",
+          "qty": 60
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 30
+        }
+      ],
+      "steps": [
+        "Taie roșiile și castraveții în cuburi mari, iar ceapa julien.",
+        "Amestecă legumele într-un bol împreună cu Măslinele.",
+        "Adaugă deasupra brânza feta tăiată cuburi sau fâșii.",
+        "Toarnă uleiul de măsline și servește fără adaos de sare (feta este deja sărată)."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r387",
+      "title": "Wok cu tofu, legume asortate și sos de soia",
+      "meal_type": "Prânz",
+      "prep_min": 25,
+      "servings": 2,
+      "cuisine": "Internațională",
+      "tags": [
+        "Vegan",
+        "Asian"
+      ],
+      "items": [
+        {
+          "ing": "tofu",
+          "qty": 250
+        },
+        {
+          "ing": "ciuperci",
+          "qty": 200
+        },
+        {
+          "ing": "dovlecel",
+          "qty": 150
+        },
+        {
+          "ing": "sos-soia",
+          "qty": 40
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Taie brânza tofu și ciupercile în cuburi, iar dovlecelul semiluni.",
+        "Rumenește tofu în uleiul încins până devine auriu pe toate părțile.",
+        "Adaugă ciupercile și dovlecelul, sotează totul la foc mediu timp de 7 minute.",
+        "Adaugă sosul de soia, amestecă și mai lasă 2 minute pe foc."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r388",
+      "title": "Orez basmati cu legume mexicane și porumb",
+      "meal_type": "Prânz",
+      "prep_min": 25,
+      "servings": 3,
+      "cuisine": "Internațională",
+      "tags": [
+        "Vegetarian",
+        "Buget"
+      ],
+      "items": [
+        {
+          "ing": "orez",
+          "qty": 200
+        },
+        {
+          "ing": "porumb",
+          "qty": 150
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 100
+        },
+        {
+          "ing": "ceapa",
+          "qty": 80
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Fierbe orezul basmati în apă cu un praf de sare, apoi scurge-l.",
+        "Călește ceapa și ardeiul gras tăiate cubulețe în uleiul de floarea-soarelui.",
+        "Adaugă porumbul dulce conservat și orezul fiert în tigaie.",
+        "Amestecă bine și încălzește totul timp de 5 minute."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r389",
+      "title": "Bol cu quinoa, avocado și ou poșat",
+      "meal_type": "Mic dejun",
+      "prep_min": 20,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Sănătos",
+        "Protein"
+      ],
+      "items": [
+        {
+          "ing": "quinoa",
+          "qty": 70
+        },
+        {
+          "ing": "avocado",
+          "qty": 1
+        },
+        {
+          "ing": "oua",
+          "qty": 1
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Fierbe quinoa în dublul cantității de apă timp de 12-15 minute.",
+        "Fierbe un ou poșat în apă clocotită cu puțin oțet timp de 3 minute.",
+        "Taie avocado felii și stropește-le cu zeamă de lămâie.",
+        "Aranjează quinoa în bol, adaugă avocado și oul poșat deasupra, stropind cu ulei de măsline."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r390",
+      "title": "Curcan marinat cu lămâie și garnitură de cartofi dulci",
+      "meal_type": "Cină",
+      "prep_min": 35,
+      "servings": 2,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Curcan",
+        "Sănătos"
+      ],
+      "items": [
+        {
+          "ing": "piept-curcan",
+          "qty": 300
+        },
+        {
+          "ing": "cartof-dulce",
+          "qty": 350
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 20
+        },
+        {
+          "ing": "usturoi",
+          "qty": 5
+        }
+      ],
+      "steps": [
+        "Taie cartoful dulce în cuburi și coace-l la cuptor 25 de minute la 200 grade.",
+        "Marinează feliile de curcan în zeamă de lămâie, usturoi pisat și ulei de măsline.",
+        "Frige curcanul într-o tigaie antiaderentă câte 5 minute pe fiecare parte.",
+        "Servește curcanul alături de cartofii dulci copți."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r391",
+      "title": "Paste cu sos cremos de iaurt grecesc și spanac",
+      "meal_type": "Prânz",
+      "prep_min": 20,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Vegetarian",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "paste",
+          "qty": 160
+        },
+        {
+          "ing": "iaurt-grecesc",
+          "qty": 150
+        },
+        {
+          "ing": "spanac",
+          "qty": 100
+        },
+        {
+          "ing": "usturoi",
+          "qty": 8
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 15
+        }
+      ],
+      "steps": [
+        "Fierbe pastele conform instrucțiunilor de pe pachet.",
+        "Călește ușor usturoiul în ulei de măsline, apoi adaugă spanacul până scade volumul.",
+        "Ia tigaia de pe foc și încorporează iaurtul grecesc (fără a-l fierbe).",
+        "Amestecă sosul obținut cu pastele scurse și servește imediat."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": false,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r392",
+      "title": "Salată mediteraneană cu sardine și fasole albă",
+      "meal_type": "Prânz",
+      "prep_min": 15,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Pește",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "sardine",
+          "qty": 120
+        },
+        {
+          "ing": "fasole",
+          "qty": 240
+        },
+        {
+          "ing": "ceapa",
+          "qty": 60
+        },
+        {
+          "ing": "rosii",
+          "qty": 150
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 20
+        },
+        {
+          "ing": "otet",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Clătește fasolea boabe din conservă și pune-o într-un bol.",
+        "Adaugă ceapa tăiată julien fin și roșiile tăiate cubulețe.",
+        "Adaugă sardinele scurse și fărâmițate ușor cu o furculiță.",
+        "Condimentează cu ulei de măsline și oțet, apoi amestecă delicat."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r393",
+      "title": "Hrișcă aromată cu ciuperci și ceapă la tigaie",
+      "meal_type": "Cină",
+      "prep_min": 25,
+      "servings": 2,
+      "cuisine": "Internațională",
+      "tags": [
+        "Vegan",
+        "Sănătos"
+      ],
+      "items": [
+        {
+          "ing": "hrisca",
+          "qty": 150
+        },
+        {
+          "ing": "ciuperci",
+          "qty": 250
+        },
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Fierbe hrișca în 300ml apă cu puțină sare timp de 15 minute.",
+        "Călește ceapa tăiată mărunt și ciupercile feliate în ulei până se evaporă apa lăsată de ciuperci.",
+        "Adaugă hrișca fiartă peste ciuperci.",
+        "Amestecă bine și mai lasă pe foc 3 minute pentru întrepătrunderea gusturilor."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r394",
+      "title": "Smoothie energizant cu banană, fructe de pădure și lapte de soia",
+      "meal_type": "Gustare",
+      "prep_min": 5,
+      "servings": 1,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Vegan",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "banana",
+          "qty": 120
+        },
+        {
+          "ing": "fructe-padure",
+          "qty": 100
+        },
+        {
+          "ing": "lapte-soia",
+          "qty": 250
+        },
+        {
+          "ing": "seminte-chia",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Pune banana ruptă bucăți în blender.",
+        "Adaugă fructele de pădure congelate și băutura vegetală de soia.",
+        "Mixează la viteză mare până obții o textură fină și omogenă.",
+        "Toarnă în pahar și presară semințe de chia deasupra."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r395",
+      "title": "Omletă mediteraneană cu brânză feta și roșii",
+      "meal_type": "Mic dejun",
+      "prep_min": 10,
+      "servings": 1,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Mic Dejun",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "oua",
+          "qty": 2
+        },
+        {
+          "ing": "branza-feta",
+          "qty": 40
+        },
+        {
+          "ing": "rosii",
+          "qty": 80
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 10
+        }
+      ],
+      "steps": [
+        "Bate ouăle într-un bol cu un praf de piper.",
+        "Încinge uleiul de măsline într-o tigaie și adaugă roșiile tăiate cubulețe timp de 2 minute.",
+        "Toarnă ouăle bătute peste roșii.",
+        "Presară fărâmituri de brânză feta, împăturește omleta și servește caldă."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": false,
+        "faraOu": false
+      }
+    },
+    {
+      "id": "r396",
+      "title": "Supă cremă de linte roșie cu morcovi și ceapă",
+      "meal_type": "Prânz",
+      "prep_min": 30,
+      "servings": 3,
+      "cuisine": "Internațională",
+      "tags": [
+        "Vegan",
+        "Supă"
+      ],
+      "items": [
+        {
+          "ing": "linte",
+          "qty": 200
+        },
+        {
+          "ing": "morcovi",
+          "qty": 150
+        },
+        {
+          "ing": "ceapa",
+          "qty": 100
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Călește ceapa și morcovii feliați în ulei de măsline timp de 5 minute.",
+        "Adaugă linte roșie spălată și 800ml apă.",
+        "Fierbe totul la foc mediu timp de 20 minute până legumele sunt moi.",
+        "Mixează supa cu un blender vertical până obții o cremă fină."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r397",
+      "title": "Pui sote cu ardei gras și sos de soia în stil oriental",
+      "meal_type": "Prânz",
+      "prep_min": 25,
+      "servings": 2,
+      "cuisine": "Internațională",
+      "tags": [
+        "Pui",
+        "Asian"
+      ],
+      "items": [
+        {
+          "ing": "piept-pui",
+          "qty": 300
+        },
+        {
+          "ing": "ardei-gras",
+          "qty": 200
+        },
+        {
+          "ing": "sos-soia",
+          "qty": 35
+        },
+        {
+          "ing": "ulei-floarea-soarelui",
+          "qty": 20
+        },
+        {
+          "ing": "usturoi",
+          "qty": 5
+        }
+      ],
+      "steps": [
+        "Taie pieptul de pui și ardeiul gras fâșii.",
+        "Încinge uleiul în tigaie și rumenește puiul până își schimbă culoarea.",
+        "Adaugă ardeiul gras și usturoiul tocat, gătind împreună 5 minute.",
+        "Toarnă sosul de soia și lasă să dea în clocot 1 minut înainte de servire."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r398",
+      "title": "Budincă caldă de ovăz cu lapte de soia și mere",
+      "meal_type": "Mic dejun",
+      "prep_min": 15,
+      "servings": 2,
+      "cuisine": "Fitness / Simplă",
+      "tags": [
+        "Mic Dejun",
+        "Sănătos"
+      ],
+      "items": [
+        {
+          "ing": "ovaz",
+          "qty": 100
+        },
+        {
+          "ing": "lapte-soia",
+          "qty": 300
+        },
+        {
+          "ing": "mere",
+          "qty": 150
+        },
+        {
+          "ing": "miere",
+          "qty": 20
+        }
+      ],
+      "steps": [
+        "Pune fulgii de ovăz și laptele de soia într-o cratiță la foc mic.",
+        "Adaugă mărul dat pe răzătoare și amestecă continuu timp de 8-10 minute.",
+        "Ia de pe foc, adaugă mierea și amestecă bine.",
+        "Servește cald în boluri."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": false,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r399",
+      "title": "Salată lejeră de ton cu porumb și castraveți",
+      "meal_type": "Gustare",
+      "prep_min": 10,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Pește",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "ton-conserva",
+          "qty": 150
+        },
+        {
+          "ing": "porumb",
+          "qty": 120
+        },
+        {
+          "ing": "castraveti",
+          "qty": 150
+        },
+        {
+          "ing": "lamaie",
+          "qty": 1
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 15
+        }
+      ],
+      "steps": [
+        "Scurge tonul și porumbul de lichidul în exces.",
+        "Taie castraveții în cuburi mici.",
+        "Combină toate ingredientele într-un bol.",
+        "Condimentează cu ulei de măsline și zeamă de lămâie după gust."
+      ],
+      "diet": {
+        "post": false,
+        "vegetarian": false,
+        "vegan": false,
+        "faraGluten": true,
+        "faraLactoza": true,
+        "faraOu": true
+      }
+    },
+    {
+      "id": "r400",
+      "title": "Paste integrale cu dovlecei și usturoi",
+      "meal_type": "Prânz",
+      "prep_min": 20,
+      "servings": 2,
+      "cuisine": "Mediteraneană",
+      "tags": [
+        "Vegetarian",
+        "Rapid"
+      ],
+      "items": [
+        {
+          "ing": "paste",
+          "qty": 160
+        },
+        {
+          "ing": "dovlecel",
+          "qty": 250
+        },
+        {
+          "ing": "usturoi",
+          "qty": 10
+        },
+        {
+          "ing": "ulei-masline",
+          "qty": 25
+        }
+      ],
+      "steps": [
+        "Fierbe pastele integrale conform indicațiilor de pe pachet.",
+        "Taie dovlecelul cubulețe sau rondele subțiri.",
+        "Călește usturoiul tocat și dovlecelul în uleiul de măsline până se rumenesc ușor.",
+        "Amestecă legumele cu pastele scurse și servește cald."
+      ],
+      "diet": {
+        "post": true,
+        "vegetarian": true,
+        "vegan": true,
+        "faraGluten": false,
+        "faraLactoza": true,
+        "faraOu": true
+      }
     }
   ]
 }
