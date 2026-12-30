@@ -46,6 +46,23 @@ export default {
           return jsonRes({ ok: true });
         }
 
+        if (action === 'bulk_sync' && Array.isArray(body.updates)) {
+          const prices = await getStoredPrices();
+          let count = 0;
+          for (const u of body.updates) {
+            const p = Math.round(Number(u.price) * 100) / 100;
+            if (!u.id || !u.store || !Number.isFinite(p) || p <= 0) continue;
+            if (!prices.overrides[u.id]) prices.overrides[u.id] = {};
+            prices.overrides[u.id][u.store] = p;
+            count++;
+          }
+          if (count > 0) {
+            prices.asOf = todayRo();
+            await kv(['SET', 'merinde:prices', JSON.stringify(prices)]);
+          }
+          return jsonRes({ ok: true, updated: count, asOf: prices.asOf });
+        }
+
         if (action === 'set_price' && body.id && body.store) {
           const price = Math.round(Number(body.newPrice) * 100) / 100;
           if (!Number.isFinite(price) || price <= 0) return jsonRes({ error: 'Preț invalid' }, 400);
